@@ -1,0 +1,17 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/ducker-dev/centerly@dsh-elevenlabs-mcp-v2/elevenlabs-mcp/client-metadata.json",
+  "client_name": "DeepSeek Harness — ElevenLabs MCP",
+  "client_uri": "https://github.com/deepseek-ai",
+  "redirect_uris": [
+    "https://cf287a0e5eddb4.app.lhr.life/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "text_to_speech speech_history_read user_read voice_generation flows image_video_generation"
+}
